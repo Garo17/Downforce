@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Formula 1 circuit archive · DOWNFORCE</title>
+<style>
+:root{--ink:#14282e;--paper:#f4f3ed;--line:#cdd3ce;--muted:#4c6469;--teal:#00665f;--red:#bd3b22;--sand:#eeede5;--mono:Consolas,"Courier New",monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.45 "Segoe UI",sans-serif}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{line-height:1.1;letter-spacing:-.035em}
+a{color:var(--teal);text-underline-offset:3px}
+a:hover{color:var(--red)}
+button,input,select{font:inherit;color:inherit;background:white;border:1px solid #a5b6b3;border-radius:4px;max-width:100%;padding:9px 12px;min-width:0}
+select,button{cursor:pointer}
+button:hover{border-color:var(--teal);background:#f2faf7}
+:focus-visible{outline:3px solid #e46426;outline-offset:2px}
+header{background:var(--ink);color:white}
+.wrap{max-width:1440px;margin:auto;padding-inline:clamp(15px,4vw,65px)}
+header .wrap,header nav,.mast,.counts,.tools,.eyebrow,.navhead,.flex,.stats,.links,.downloads,footer{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+header .wrap,.mast,.navhead,.flex,footer{justify-content:space-between}
+header .wrap{min-height:58px;padding-block:12px}
+header a,header button{color:#e3ede9;background:none;padding:0;border:none;font-weight:600;font-size:14px;text-decoration:none}
+header a:hover,header button:hover{background:transparent;color:#ffad87}
+.brand{font-weight:900;font-style:italic;letter-spacing:.045em;font-size:19px}
+.brand:before{content:"";display:inline-block;width:29px;height:13px;background:repeating-linear-gradient(90deg,#ff7651 0 7px,transparent 7px 10px);transform:skew(-28deg);margin-right:10px}
+.mast{padding-block:28px 23px}
+h1{font-size:clamp(29px,3.4vw,46px)}
+.eyebrow,.label,.navhead,.counts span,.stat small,.chip,summary,.mapbar{font:700 12px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.07em}
+.eyebrow{color:var(--red);margin-bottom:7px}
+.counts{gap:24px}
+.counts span,.stat small{display:block;color:var(--muted);margin-top:4px}
+.counts b{font-size:26px;line-height:1;font-variant-numeric:tabular-nums}
+.tools{border-block:1px solid var(--line);padding:14px 0;gap:10px}
+.tools input{flex:1 1 270px}
+.tools label{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:14px;font-weight:600}
+.tools select{font-size:15px;color:var(--ink)}
+#reset{background:none;border-color:transparent;color:var(--teal);font-weight:600;font-size:14px}
+main{display:grid;grid-template-columns:clamp(255px,24vw,339px) 1fr;gap:clamp(18px,2.6vw,40px);margin:20px 0 36px;align-items:start}
+aside{position:sticky;top:12px}
+.navhead{height:33px;color:var(--muted)}
+#list{overflow:auto;max-height:calc(100vh - 68px);scrollbar-width:thin;padding:2px 8px 4px 2px}
+.venue{display:flex;width:100%;text-align:left;align-items:center;gap:12px;line-height:1.25;padding:9px 6px;border:1px solid transparent;border-bottom-color:var(--line);border-radius:0;background:transparent}
+.venue svg{width:47px;height:45px;flex:none;color:var(--muted)}
+.venue b,.venue small{display:block}
+.venue small{margin-top:4px;font-size:13px;color:var(--muted)}
+.venue[aria-current=true]{background:#d8eae5;border-color:transparent;border-left:4px solid var(--teal);padding-left:3px}
+.venue[aria-current=true] svg{color:var(--teal)}
+#mobile{display:none;width:100%}
+#detail{min-width:0}
+#detail h2{font-size:clamp(30px,3vw,42px);overflow-wrap:anywhere}
+.subtitle,.subtext,.caption,footer{color:var(--muted);font-size:14px}
+.subtitle{margin:6px 0 18px}
+.hero{display:grid;grid-template-columns:44% 1fr;overflow:hidden;border:1px solid var(--line);background:white;border-radius:7px}
+.map{min-height:325px;background-color:#122e34;background-image:linear-gradient(90deg,#ffffff08 1px,transparent 1px),linear-gradient(#ffffff08 1px,transparent 1px);background-size:22px 22px;color:#ff835a;padding:15px 18px;display:flex;flex-direction:column;align-items:center;justify-content:space-between}
+.mapbar{display:flex;width:100%;align-items:center;justify-content:space-between;color:#cbdfdb;gap:10px;font-size:11px}
+.map svg{width:100%;height:clamp(232px,21vw,310px);overflow:visible;filter:drop-shadow(0 2px 1px #0004)}
+.map button,.map a{border:none;color:#caf4e9;background:transparent;padding:3px 0;font:inherit;text-decoration:underline;text-underline-offset:3px}
+.map button:hover,.map a:hover{color:white}
+.spec{padding:clamp(16px,2vw,27px);min-width:0}
+.label{color:var(--muted)}
+#layout{width:100%;font-size:15px;margin:6px 0 16px;background:#f7f9f8}
+h3{font-size:23px}
+.spec h3{font-size:21px}
+.stats{gap:14px 22px;margin:18px 0;border-block:1px solid var(--line);padding-block:13px}
+.stat b{font:700 22px/1.1 var(--mono)}
+.stat small{font-size:11px}
+.links{gap:8px 16px;font-size:14px;font-weight:600;margin-top:12px}
+.warn{color:#884220;background:#fff2e3;border-left:3px solid #c85c30;padding:8px 11px;margin-top:10px;font-size:14px}
+section{border-top:1px solid var(--line);padding-top:19px;margin-top:23px}
+.sources{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.source{background:white;border:1px solid var(--line);border-radius:5px;padding:15px 17px}
+.source:only-child{grid-column:1/-1}
+.source h4{font-size:17px;line-height:1.32;margin:6px 0 8px}
+.source .label{color:var(--red);font-size:11px}
+.source p{font-size:15px}
+.source a,.links a,.result{overflow-wrap:anywhere}
+.results{display:flex;gap:7px;flex-wrap:wrap;margin-top:13px}
+.result{border:1px solid #aac6bf;border-radius:3px;padding:6px 10px;font-size:14px;background:#fff;text-decoration:none;font-weight:600}
+.result:hover{border-color:var(--red)}
+#detail .caption{margin-top:8px}
+.trace{display:flex;align-items:center;gap:16px;flex-wrap:wrap;background:white;border:1px solid var(--line);border-radius:5px;padding:16px;margin-top:14px}
+.trace svg{width:min(220px,100%);color:var(--teal);margin:auto}
+.trace>div{flex:1 1 255px;min-width:0}
+.trace .label{color:var(--red)}
+.periodPlot{flex:1 1 285px;min-width:0;text-align:center}
+.periodPlot svg{display:block;width:100%;max-height:300px}
+.periodPlot label{display:inline-flex;gap:7px;align-items:center;font-size:14px;cursor:pointer;color:var(--muted)}
+.periodPlot input{accent-color:var(--teal)}
+.periodPlot label:after{content:"";width:22px;border-top:3px dashed #a44c2f}
+.periodPlot:has(input:not(:checked)) .later{display:none}
+.trace .periodInfo{flex:1 1 280px}
+.periodInfo .caption{overflow-wrap:anywhere}
+details{margin-top:15px}
+summary{cursor:pointer;color:var(--teal);padding:5px 0}
+details p{margin:6px 0}
+dialog{border:0;padding:28px;width:min(520px,93vw);border-radius:6px;color:var(--ink)}
+dialog::backdrop{background:#102327a8}
+dialog p{margin:15px 0}
+dialog h2{font-size:27px}
+footer{border-top:1px solid var(--line);padding:20px 0 36px}
+@media(max-width:1060px){.counts{gap:16px}.hero{grid-template-columns:41% 1fr}.map{padding:12px}.mapbar{font-size:10px}.sources{grid-template-columns:1fr}.stats{gap:12px}.spec{padding:16px}}
+@media(max-width:880px){main{display:block;margin-top:12px}aside{position:static;margin-bottom:21px}#list{display:none}#mobile{display:block}.tools input{flex-basis:100%}.mast{padding-block:21px}.map{min-height:265px}.map svg{height:216px}.tools label{flex:1}.tools select{flex:1}.counts b{font-size:21px}.counts span{font-size:11px}.tools{gap:8px}.counts{gap:21px}.navhead{height:29px}}
+@media(max-width:600px){header .wrap{gap:7px}header nav{gap:12px}.brand{font-size:16px}header a,header button{font-size:13px}.hero{display:flex;flex-direction:column}.tools label{display:block;font-size:12px}.tools select{width:100%;font-size:14px;padding-inline:4px;margin-top:3px}#reset{padding:8px 1px;align-self:end}.map svg{height:205px}.map{min-height:248px}.spec h3{font-size:20px}.stat b{font-size:20px}.links{gap:10px 14px}.subtitle{margin-bottom:12px}.stats{gap:20px}.mast{gap:14px}.counts{gap:18px}h3{font-size:21px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="brand">DOWNFORCE</div><nav><a href="../adelaide-f1/index.html">Adelaide archive</a><button id="about">Sources &amp; files</button></nav></div></header>
+<div class="wrap">
+<div class="mast"><div><div class="eyebrow">World Championship &nbsp; / &nbsp; 1950–2026</div><h1>Formula 1 circuit archive</h1></div>
+<div class="counts"><div><b>78</b><span>Venues</span></div><div><b>191</b><span>Layout records</span></div><div><b>1,172</b><span>Races</span></div></div></div>
+<div class="tools">
+<input type="search" id="q" aria-label="Search circuits" placeholder="Search by venue, country, race or corner">
+<label>Season <select id="season"><option value="">All seasons</option></select></label>
+<label>Collection <select id="scope"><option value="">All venues</option><option value="one">One race only</option><option value="many">Multiple layouts</option><option value="geo">With GeoJSON</option><option value="period">1989 additions</option><option value="new">First additions</option><option value="gap">Missing GeoJSON</option></select></label>
+<button id="reset">Reset</button>
+</div>
+<main>
+<aside><div class="navhead"><span id="total" aria-live="polite"></span><span id="sort"></span></div><div id="list"></div><select aria-label="Venue" id="mobile"></select></aside>
+<article id="detail"></article>
+</main>
+<noscript>Open README.md for the venue directory and reference links.</noscript>
+<footer><span>Circuit outlines by Jules Roy · Data from F1DB and DOWNFORCE research · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> for F1DB material</span><a href="README.md">Research notes</a></footer>
+</div>
+<dialog id="notes">
+<div class="flex"><h2>Sources &amp; files</h2><form method="dialog"><button>Close</button></form></div>
+<p>The archive follows World Championship rounds held from 1950 through 2026, including the Indianapolis 500 through 1960. Different race names and rebuilt layouts stay with their venue.</p>
+<p>The 191 records include lap specifications and small revisions. Several share one of the 160 <a id="f1db">F1DB files</a>. The drawings show the route schematically. Use dated photographs and plans for construction details.</p>
+<p>Open the linked media at its source. Individual licences and access conditions apply. The outlines, notes and race index work offline.</p>
+<p>84 geographic references cover 69 venues. Some locate the site only. The <a href="trace-notes.md">1989 review and source notes</a> explain which layouts need further work. Map data includes <a href="https://circuitatlas.app/terms">Circuit Atlas</a> and <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>. Check the credit on each feature.</p>
+<div class="downloads"><button id="json">Export archive JSON</button><a href="geography.geojson" download>Save GeoJSON</a><a href="traces/1989.geojson" download>Seven 1989 traces ↓</a></div>
+</dialog>
+<script src="atlas.js"></script>
+<script src="geo-data.js"></script>
+<script src="archive.js"></script>
+</body>
+</html>

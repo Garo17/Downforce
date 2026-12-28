@@ -1,0 +1,50 @@
+{
+  "rivals": ["Cairn Racing", "Estuary GP"],
+  "roster": [
+    "Nora Fenwick",
+    "Ivo Pell",
+    "Alba Serrin",
+    "Mara Cresset",
+    "Emil Morven",
+    "Evan Varlo",
+    "Basil Linden",
+    "Denis Corder",
+    "Eli Rivet",
+    "Hugo Larkspur",
+    "June Farrow",
+    "Rosa Verdin"
+  ],
+  "liveries": [[24, 107, 106], [180, 90, 48], [53, 63, 121]],
+  "portraits": {"Nora Fenwick": "Nora Fenwick.png"},
+  "sponsors": [
+    {"name": "Tern Signal", "trade": "Radio", "nation": 0, "retainer": 27, "condition": "appearance"},
+    {"name": "Beacon Foundry", "trade": "Castings", "nation": 1, "retainer": 32, "condition": "entry"}
+  ],
+  "calendar": [
+    "High_Tor", "Aleph_Park", "Farang", "Villa", "Clementine", "Sandwort",
+    "Mozarelli", "Marin_Beach", "Azelia", "Del_Lago", "Mizuki", "Jasmine"
+  ],
+  "venues": {
+    "High_Tor": 1,
+    "Aleph_Park": 4,
+    "Farang": 3,
+    "Villa": 1,
+    "Clementine": 2,
+    "Sandwort": 6,
+    "Mozarelli": 1,
+    "Marin_Beach": 7,
+    "Azelia": 4,
+    "Del_Lago": 5,
+    "Mizuki": 3,
+    "Jasmine": 7,
+    "Goldstone": 0
+  },
+  "engines": {"works_hp": 18, "lease_cost": 14, "factory_cost": 54, "customer_fee": 25, "wear_percent": 108},
+  "components": {"mass_kg": 12, "grip_per_mille": 17, "batch_risk": 25},
+  "technology": [
+    {"name": "Reed induction", "target": "Power", "hp": 23, "kg": 3, "grip": 0, "wear": 6},
+    {"name": "Ribbed bellcrank", "target": "Corners", "hp": 0, "kg": -2, "grip": 14, "wear": 2},
+    {"name": "Baffled sump", "target": "Endurance", "hp": -1, "kg": 2, "grip": 0, "wear": -14}
+  ],
+  "rules": {"refuelling": "banned", "safety": 3, "testing_limit": 6, "points": [12, 8, 5, 3, 2, 0], "drop": 1}
+}

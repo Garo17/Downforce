@@ -1,0 +1,26 @@
+{
+  "name": "Adelaide Street Circuit 1995",
+  "tagline": "Victoria Park to Rundle Road and back along Brabham Straight",
+  "width_m": 12,
+  "wall_gap_m": 2.5,
+  "corners": [
+    {"x": -119, "y": 157.25, "radius_m": 20},
+    {"x": -149.3, "y": 150.6, "radius_m": 22},
+    {"x": -249.6, "y": 216.3, "radius_m": 48},
+    {"x": -559.4, "y": 197.2, "radius_m": 16},
+    {"x": -568.9, "y": 359.8, "radius_m": 15},
+    {"x": -724.7, "y": 350, "radius_m": 16},
+    {"x": -739.5, "y": 628, "radius_m": 85},
+    {"x": -812, "y": 687, "radius_m": 60},
+    {"x": -821, "y": 810.5, "radius_m": 17},
+    {"x": -448, "y": 836.59, "radius_m": 105},
+    {"x": 265, "y": 218, "radius_m": 18},
+    {"x": 72, "y": 241, "radius_m": 45},
+    {"x": 12.4, "y": 172.5, "radius_m": 21},
+    {"x": 61.3, "y": 52.8, "radius_m": 95},
+    {"x": 210, "y": -85.5, "radius_m": 110},
+    {"x": 222.6, "y": -294.15, "radius_m": 19.5},
+    {"x": 112, "y": -148}
+  ],
+  "start_leg": 16
+}

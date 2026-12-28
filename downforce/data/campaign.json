@@ -1,0 +1,222 @@
+{
+  "countries": [
+    {
+      "name": "Umbra",
+      "capital": "Umbra City",
+      "east": 0,
+      "north": 260,
+      "industry": 5,
+      "tradition": 5,
+      "bloc": "Coast"
+    },
+    {
+      "name": "Vesper",
+      "capital": "Vila",
+      "east": 640,
+      "north": 120,
+      "industry": 3,
+      "tradition": 5,
+      "bloc": "Coast"
+    },
+    {
+      "name": "Aster",
+      "capital": "Levin",
+      "east": 405,
+      "north": 890,
+      "industry": 5,
+      "tradition": 3,
+      "bloc": "North"
+    },
+    {
+      "name": "Korin",
+      "capital": "Kora",
+      "east": 5110,
+      "north": -290,
+      "industry": 4,
+      "tradition": 3,
+      "bloc": "Pacific"
+    },
+    {
+      "name": "Meridia",
+      "capital": "Azelia",
+      "east": 6840,
+      "north": -2480,
+      "industry": 2,
+      "tradition": 4,
+      "bloc": "Pacific"
+    },
+    {
+      "name": "Solana",
+      "capital": "Del Lago",
+      "east": -4660,
+      "north": -2310,
+      "industry": 2,
+      "tradition": 5,
+      "bloc": "Atlantic"
+    },
+    {
+      "name": "Norvik",
+      "capital": "Sandwort",
+      "east": -185,
+      "north": 1280,
+      "industry": 3,
+      "tradition": 4,
+      "bloc": "North"
+    },
+    {
+      "name": "Altair",
+      "capital": "Marin",
+      "east": -3290,
+      "north": 480,
+      "industry": 4,
+      "tradition": 2,
+      "bloc": "Atlantic"
+    }
+  ],
+  "calendar": [
+    "Goldstone",
+    "Aleph_Park",
+    "Farang",
+    "Villa",
+    "Clementine",
+    "Sandwort",
+    "Mozarelli",
+    "Marin_Beach",
+    "Azelia",
+    "Del_Lago",
+    "Mizuki",
+    "Jasmine"
+  ],
+  "venues": {
+    "Goldstone": 0,
+    "Aleph_Park": 4,
+    "Farang": 3,
+    "Villa": 1,
+    "Clementine": 2,
+    "Sandwort": 6,
+    "Mozarelli": 1,
+    "Marin_Beach": 7,
+    "Azelia": 4,
+    "Del_Lago": 5,
+    "Mizuki": 3,
+    "Jasmine": 7,
+    "High_Tor": 0
+  },
+  "roster": [],
+  "rivals": [],
+  "liveries": [],
+  "portraits": {},
+  "sponsors": [
+    {
+      "name": "Sonitec",
+      "trade": "Audio",
+      "nation": 2,
+      "retainer": 26,
+      "condition": "driver"
+    },
+    {
+      "name": "Turfmaster",
+      "trade": "Garden",
+      "nation": 0,
+      "retainer": 22,
+      "condition": "appearance"
+    },
+    {
+      "name": "Autologic",
+      "trade": "Audio",
+      "nation": 3,
+      "retainer": 29,
+      "condition": "supplier"
+    },
+    {
+      "name": "Riviera",
+      "trade": "Travel",
+      "nation": 5,
+      "retainer": 24,
+      "condition": "entry"
+    },
+    {
+      "name": "Curva",
+      "trade": "Clothing",
+      "nation": 1,
+      "retainer": 31,
+      "condition": "person"
+    }
+  ],
+  "engines": {
+    "works_hp": 12,
+    "lease_cost": 9,
+    "factory_cost": 48,
+    "customer_fee": 22,
+    "wear_percent": 102
+  },
+  "components": {
+    "mass_kg": 0,
+    "grip_per_mille": 0,
+    "batch_risk": 12
+  },
+  "technology": [
+    {
+      "name": "Variable intake",
+      "target": "Power",
+      "hp": 11,
+      "kg": 2,
+      "grip": 0,
+      "wear": 4
+    },
+    {
+      "name": "Torsion linkage",
+      "target": "Corners",
+      "hp": 0,
+      "kg": -2,
+      "grip": 16,
+      "wear": 2
+    },
+    {
+      "name": "Twin oil pickup",
+      "target": "Endurance",
+      "hp": -2,
+      "kg": 1,
+      "grip": 0,
+      "wear": -12
+    },
+    {
+      "name": "Flexible skirt",
+      "target": "Corners",
+      "hp": -3,
+      "kg": 4,
+      "grip": 27,
+      "wear": 7
+    },
+    {
+      "name": "Pulse exhaust",
+      "target": "Power",
+      "hp": 16,
+      "kg": 4,
+      "grip": -3,
+      "wear": 8
+    },
+    {
+      "name": "Ceramic coating",
+      "target": "Endurance",
+      "hp": 3,
+      "kg": -1,
+      "grip": 0,
+      "wear": -9
+    }
+  ],
+  "rules": {
+    "refuelling": "period",
+    "safety": 1,
+    "testing_limit": 4,
+    "points": [
+      9,
+      6,
+      4,
+      3,
+      2,
+      1
+    ],
+    "drop": 2
+  }
+}

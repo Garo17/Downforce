@@ -1,0 +1,45 @@
+# Allowlist for the files published from this checkout.
+# Git must be allowed to traverse a directory before it can include files there.
+*
+
+# Root documentation, license, and repository configuration
+!/.gitignore
+!/.gitattributes
+!/LICENSE
+!/*.md
+!/Notes.txt
+!/requirements.txt
+!/run.py
+
+# Python source, tests, and development tools
+!/downforce/
+!/downforce/**/
+!/downforce/**/*.py
+!/tests/
+!/tests/**/
+!/tests/**/*.py
+!/tools/
+!/tools/**/
+!/tools/**/*.py
+!/tools/**/*.glsl
+!/tools/**/*.md
+
+# Documentation and the text data used by the circuit atlas
+!/docs/
+!/docs/**/
+!/docs/**/*.md
+!/docs/**/*.txt
+!/docs/**/*.html
+!/docs/**/*.css
+!/docs/**/*.js
+!/docs/f1-circuits/**/*.geojson
+
+# Bundled configuration, authored circuit definitions, and examples
+!/downforce/data/campaign.json
+!/circuits/
+!/circuits/*.md
+!/circuits/Adelaide_1995.csv
+!/circuits/Adelaide_1995.json
+!/circuits/Sussy_Circuit_II.json
+!/examples/
+!/examples/*.json

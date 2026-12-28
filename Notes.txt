@@ -1,0 +1,191 @@
+Working notes and early ideas for DOWNFORCE. The championship became Grand Prix One (GP1). See README.md for playable modes and scoring, docs/project-history.md for milestones and DOWNFORCE - Design Q&A.md for the original decisions.
+
+!Project archive
+
+Save all DOWNFORCE footage under K:\Archive\Downforce. This includes raw recordings, gameplay and QA captures, rendered frame sequences, intermediate videos, and final exports. Set capture and render output paths to a subfolder of the archive before starting each job.
+
+Save future release packages, QA screenshots, and completed renders in the same archive. Use output\vX.Y.Z for release packages, output\qa for QA screenshots grouped by run, and a project or run subfolder for completed renders. After a QA or broadcast run is complete, archive any working files needed to reproduce it.
+
+!Original pitch
+
+A 2D top-down Formula 1-style racing and management game which allows custom tracks and uses neural net AI. The game will allow you to modify vehicle components, tyres, fuel and pit strategy. You can drive using WASD and arrow keys.
+
+I think this is a really good idea honestly. The only issue I see is that it doesn't really relate to any of my other stuff. The only major draw would be the neural AI for the racing. I'm sure there are many ways to implement driving AI however.
+
+Having said that, I've recently had a kind of dream in the back of my head of making my own racetrack, and this would of course enable that.
+
+!Feature list
+
+* Manage your own Downforce team.
+* Historical progress - Start in the 50s and progress to modern designs and technology.
+* Custom tracks - Easy to make in paint. Make any track, real or imaginary, high speed rings, street courses, go-kart tracks.
+* Moddable - Make a legit F1 mod with real characters and teams.
+* Custom rules - Have Downforce the way you want it with your own set of regulations and danger level.
+
+!Other feature ideas
+
+* If there is commentary there must be Murray-isms ("There's nothing wrong with the car except that it's on fire")
+
+!Racetrack design
+
+It will use simple bitmaps or PNG. One colour will represent the racing area, one colour will represent barriers, and another colour will represent runoff areas. The AI will automatically figure out where it can go along the track.
+
+!Minimum viable product
+
+The first stage of development would probably be to implement driving without any AI. AI can then be implemented once the basic mechanisms have been implemented.
+
+* 3 teams
+* 2 cars per team
+* 1 driver per car
+* 50 laps but the tracks are only about 30 seconds a lap.
+* Hard tyres last 25 laps, soft tyres last 20 laps, super softs last 10 laps.
+* Slicks and wet tyres.
+* Random weather.
+* Fuel lasts for 30 laps.
+* Tracks consist of road, barrier and runoff.
+* Damage model: Tyres, engine, clutch, front wing, rear wing
+* GP
+* Randomly generated drivers and crew
+* unlimited practise
+* qualifying is best of 3 consecutive laps
+* 1 point for pole position
+* 1 point for fastest lap
+* normal team/driver ranking system.
+* collision avoidance system?
+
+!Devplan
+
+Racing AI along black and white track. Black is obstacle and white is track.
+
+!Name
+
+I was surprised to find that there is no F1 knockoff game which uses the name "Downforce". I think it's a really sharp name for an F1 racing game.
+
+I still need to come up with an in-universe name for the motorsport.
+
+!Teams
+
+In order of latest results. Some teams might also be named after UBV countries. I am mostly basing team names off the 2012, 1988 and 1993 seasons, because they are basically the only seasons I know anything about.
+
+See here for deets: https://f1.fandom.com/wiki/F1_2012_(video_game)
+
+* Red Bull - Red Rocket
+* Ferrari - Feretti
+* McLaren - Radical Larry
+* Lotus - Nymph
+* Mercedes - Miranda
+* Sauber - Saber
+* Force India - Force Uber
+* Williams - Wilsons
+* Toro Rosso - Crimson Missile
+* Skideria
+* Caterham - Catterman
+* HRT - UBV, MIPS
+
+!!Historical competitors
+
+* Haas - House
+* Tyrrell-Ford - Tyrian
+* Honda - Lando
+* Arrows - Bolts
+* Ford - Fjord
+* Alfa Romeo - Aleph Romero
+* Benetton-Ford - Benson
+* Minardi-Ford - Monero
+
+!Famous Drivers
+
+* Alain Prost - Allen Frost
+* Ayrton Senna - Aaron Sienna
+* Michael Schumacher - Mike Schubert
+* Lewis Hamilton - Louis Hamill
+* Juan Manuel Fangio - Manuel Frangipani
+* Jim Clark - Joe Clerk
+* Sir Jackie Stewart - Jackson Stalwart
+* Sir Stirling Moss - Stuart Moses
+
+!Tracks
+
+Based on 2012 season which has 20 tracks, quite a lot.
+
+* Albert Park - Aleph Park, Alfred Park
+* Sepang - Farang
+* Shanghai - Songhei
+* Bahrain - Bohrun
+* Circuit de Catalunya - Caipirinha
+* Circuit de Monaco - Moeneko
+* Circuit Gilles Villeneuve - Villa
+* Valencia Street Circuit - Clementine
+* Silverstone - Goldstone
+* Hockenheimring - Hockering
+* Hungaroring - Hungering
+* Circuit de Spa-Francorchamps - Spur-Frankenchomps
+* Autodromo Nazionale Monza - Mozarelli
+* Marina Bay Street Circuit - Marin Beach
+* Suzuka Circuit - Mizuki Circuit
+* Korea International Circuit - Kora
+* Buddh International Circuit - Budda
+* Yas Marina Circuit - Jasmine
+* Circuit of the Americas - Circuit of Umbra
+* Autódromo José Carlos Pace - Autodrome
+
+!Historical tracks
+
+There's probably an assload, plus historical layouts and whatnot.
+
+* Adelaide - Azelia
+* Interlagos - Del Lago
+* Circuit Zandvoort - Sandwort
+* Sochi - Snowchi
+* Baku - Boku
+* Autodromo do Algarve - Agave
+* Imola - Impala
+* Hanoi - Henai
+* Istanbul Park - Trumbull Park
+
+!Trackside billboards (1995)
+
+* SONITEC - The sound of Grand Prix racing. Buy a spare.
+* AUTOLOGIC - Taking the driver out of the equation.
+* Monarch Lights - The future is mild.
+* TURFMASTER - The sound of tomorrow, today
+* CASH - Accepted in the real world.
+* CURVA - Italian Swimwear - Eyes on the road.
+* SOTTO - Italian Lingerie - Less drag. More lift.
+* RIVIERA - Sun Oil - Minimum coverage. Maximum exposure.
+* TORO - Pour Homme - Best worn with nothing else.
+
+!Progression
+
+* Karts
+* Feeder
+* Low team
+* High team
+* Own team
+
+!Notes
+
+Chequered Flag for the ZX Spectrum has some hilarious knockoff team names:
+
+* McFaster - McLaren
+* Feretti - Ferrari
+
+Knockoff terms for Formula 1:
+
+Grand prix, GP, GP1.
+
+* Feretti and McFaster are references to Chequered Flag for the ZX Spectrum
+* Farang is Thai for "foreigner".
+* Del Lago is from Resident Evil 4 and means "from the lake".
+
+!Promo filming - fixed microphones
+
+* Adelaide 1989, Brabham Straight, 01:49.83. The camera sat 12 cm above the road, but the microphone followed car 07's elevation and started 2.61 m underground. Terrain muffled the first drive-bys while the rest of the field stayed loud.
+* For fixed roadside, grandstand and panning shots, anchor the listener to the camera's world coordinates. Pass world_z=float(eye[2]) to Listener and measure the relative height from the road at the microphone, allowing 0.54 m for the engine. Keep this independent of the selected car and the lens aim.
+* Before a reshoot, check both Brabham ground cameras as cars pass. The microphone must stay at its mounting height and the clear road should cause zero terrain obstruction. Check this before adjusting gain. Use the corrected live36 promo rig when copying older shots.
+
+!Game design notes
+
+Obviously now we know which tech works and which doesn't. For example we know that wings are a good idea. How can we allow for this will still making a challenging game?
+
+There are several options. Firstly the other teams should be watching to see what works and doesn't work. Additionally wings only work if you have enough engine power to overcome the drag. Finally, there should be variations in design quality which means having a bad wing might be worse than having no wing.
