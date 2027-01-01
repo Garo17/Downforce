@@ -2,7 +2,7 @@
 
 **Approved visual reference** for the second optional pit crew, the Japanese school motor club. Use this portrait for future character art and models alongside the [catgirl crew](catgirl-pit-crew.md).
 
-![The four Wren School Motor Club members with their pit equipment in the garage](schoolgirl-pit-crew.png)
+The local reference `docs/schoolgirl-pit-crew.png` shows the four Wren School Motor Club members with their pit equipment in the garage.
 
 Keep the expressive anime faces and natural proportions. The club uniform pairs white blouses and striped navy sailor collars with red neckerchiefs, navy pleated skirts and mechanic’s gloves. A gold wing crest sits above the WREN lettering on each breast pocket.
 
@@ -21,13 +21,4 @@ The crew follows your team in every season from 1967 to 1999, including custom c
 
 The sailor collars, cuffs, waistbands and pleated skirts match the car’s paint. The white blouses, striped trim and red neckerchiefs stay consistent across teams. The DF-89 retains the reference navy and gold.
 
-### Model and replay exports
-
-With the project’s Python environment active, run the following commands from the project root. The files go to `output/Adelaide 1995/1989/Schoolgirls`.
-
-| Command | Output |
-| --- | --- |
-| `python tools/preview_schoolgirl_crew.py` | Posed four-person GLB and studio PNG |
-| `python tools/crew_turntable.py --schoolgirls` | 20-second rotating views and portraits |
-| `python tools/animate_pit_crew.py --schoolgirls` | Animated 15-second pit stop GLB |
-| `python tools/film_pit_crew.py --schoolgirls --detail` | 28-second half-speed replay from the game renderer |
+See the [native character tools](native.md#character-and-helmet-artwork) for model export and editing.

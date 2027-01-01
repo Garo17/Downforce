@@ -1,6 +1,6 @@
 # DOWNFORCE
 
-> **Design scope.** Sections 1–6 describe the intended campaign. Sections 7–8 preserve the original v0.1 milestone. For a comparison with the playable game, see the [development history](docs/project-history.md). For controls, saves and race rules, use the [player guide](README.md#get-on-track).
+> **Design scope.** Sections 1–6 describe the intended campaign. Sections 7–8 preserve the original v0.1 milestone. For a comparison with the playable game, see the [development history](docs/project-history.md). For controls, saves and race rules, use the [player guide](docs/native.md#drive-or-watch).
 
 ## 01 / Grand Prix One
 
@@ -173,7 +173,7 @@ A resumed race needs car states, weather, pending decisions and individual drive
 
 > Proposed performance check | Run the same race with and without drawing frames. Hold starting conditions, driver models and the random seed constant. Check the physics steps, driver decisions and results. Measure simulation hours per elapsed hour, training time and memory before estimating the cost of a new career.
 
-**Prototype implementation.** The game uses pygame-ce for the interface, ModernGL for 3D and NumPy for the live neural drivers. The Adelaide grid's recurrent networks train offline with PyTorch. The [development checks](README.md#development) cover race results across renderers and the cost of running sessions.
+**Prototype implementation.** The game uses pygame-ce for the interface, ModernGL for 3D and NumPy for the live neural drivers. The Adelaide grid's recurrent networks train offline with PyTorch. The [development checks](docs/native.md#build-and-test) cover race results across renderers and the cost of running sessions.
 
 *Interview 8A 9C 23B 38B 49B 50C 51B 52C 53B 54A 55C*
 
@@ -206,7 +206,7 @@ Pass the mandatory checkpoints in order and cross the timing line forwards. A mi
 
 ## 08 / How to verify v0.1
 
-These were the acceptance criteria for the first playable build. Repeat the manual checks on the same circuit on Windows and Linux. Automated checks cover [circuit imports and timing](tests/test_track.py) and [driving](tests/test_driving.py).
+These were the acceptance criteria for the first playable build. Repeat the manual checks on the same circuit on Windows and Linux. Automated checks cover [circuit imports and timing](native/venue_tests.cpp) and [driving](native/drive_ui_tests.cpp).
 
 ### Manual driving test
 
@@ -227,4 +227,4 @@ These were the acceptance criteria for the first playable build. Repeat the manu
 2. Run a trial Grand Prix with three teams, six cars and 50 laps. Add rain, wet tyres and damage after a dry strategy test.
 3. Carry two competing engineering proposals through the winter between the 1967 and 1968 seasons. Check whether the new car delivers the promised gains.
 
-The three-team trial comes from the original notes. The prototype now specifies [scoring](README.md#championship-and-career), the [track palette](README.md#paint-a-circuit) and [gearbox ratios](downforce/gear_setup.py). The full UBV geography remains a design question.
+The three-team trial comes from the original notes. The prototype now specifies [scoring](docs/gp1-campaign.md), the [track palette](docs/native.md#circuits-and-data-packs) and [gearbox ratios](native/axle_gear.cpp). The full UBV geography remains a design question.

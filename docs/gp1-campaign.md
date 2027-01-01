@@ -1,5 +1,7 @@
 # Your first Grand Prix One campaign
 
+> In the C++ game, start with **K** and then **F4**, or launch `DOWNFORCE-GL.exe --campaign`. See [the current career controls](native.md#run-a-constructor) for weekend, save and retirement options. The pages below document the original campaign.
+
 Grand Prix One begins in 1967. You run the constructor, hire the drivers and decide what to put on the grid. The drivers race both cars in the championship. You can [drive in testing, practice and a standalone Grand Prix](standalone-driving.md).
 
 ## Found a team
@@ -12,7 +14,7 @@ Grand Prix One begins in 1967. You run the constructor, hire the drivers and dec
 
 The Drivers page lists the most recent classified result or retirement, including junior starts and races before 1967. Asking pay reflects the driver’s record. Start with **Personnel → Timesheets** to compare drivers in the same race. **Driver file** lets you interview a candidate before making an offer.
 
-For a direct launch, use `DOWNFORCE.exe --campaign` on Windows, `./DOWNFORCE --campaign` on Linux or `python run.py --campaign` from source. It opens your current file, or the charter if you have no save. **Esc** on the charter returns to the founding page.
+For a direct launch, use `DOWNFORCE-GL.exe --campaign` in the Windows folder. It opens your current file, or the charter if you have no save. **Esc** on the charter returns to the founding page.
 
 ## Find a department
 

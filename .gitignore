@@ -8,31 +8,29 @@
 !/LICENSE
 !/*.md
 !/Notes.txt
-!/requirements.txt
-!/run.py
+!/scripts/
+!/scripts/*.ps1
+!/scripts/*.psm1
 
-# Python source, tests, and development tools
+# Native game sources. Generated assets, captures and binaries stay in build/ and output/.
+!/native/
+!/native/*.cpp
+!/native/*.hpp
+!/native/*_cuda_kernels.cu
+!/native/*_cuda_ptx.inc
+!/native/build.cmd
+
+# Source data for the C++ exporters and trainers
 !/downforce/
-!/downforce/**/
-!/downforce/**/*.py
-!/tests/
-!/tests/**/
-!/tests/**/*.py
-!/tools/
-!/tools/**/
-!/tools/**/*.py
-!/tools/**/*.glsl
-!/tools/**/*.md
+!/downforce/data/
 
-# Documentation and the text data used by the circuit atlas
+# Documentation
 !/docs/
 !/docs/**/
 !/docs/**/*.md
-!/docs/**/*.txt
-!/docs/**/*.html
-!/docs/**/*.css
-!/docs/**/*.js
-!/docs/f1-circuits/**/*.geojson
+!/assets/
+!/assets/adelaide-source/
+!/assets/adelaide-source/README.md
 
 # Bundled configuration, authored circuit definitions, and examples
 !/downforce/data/campaign.json
@@ -41,5 +39,6 @@
 !/circuits/Adelaide_1995.csv
 !/circuits/Adelaide_1995.json
 !/circuits/Sussy_Circuit_II.json
+!/circuits/*_1989.json
 !/examples/
 !/examples/*.json

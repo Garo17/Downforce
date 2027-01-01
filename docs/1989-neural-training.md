@@ -1,8 +1,10 @@
 # Adelaide 1989 neural driver experiments
 
+> This is the original experiment log. For the current C++ tools, see [training the playable drivers](native.md#train-the-drivers) and [resuming a five-lap research series](native.md#continue-a-five-lap-series). The checkpoint formats and race rules differ.
+
 **Through Generation 130, the drivers learned to travel farther, but they still struggle to finish a lap.** In the latest 20 generations, mean distance on the fixed test rose 17.4%. No driver completed a lap with separate pedals. Car #8 completed one in each of two separate combined-pedal evaluations.
 
-These experiments use a frozen copy of the [26-car Adelaide grid](../README.md#the-26-car-grid). The [playable game's controllers](../README.md#how-the-adelaide-grid-drives) remain unchanged by this training run.
+These experiments use a frozen copy of the [26-car Adelaide grid](../README.md#adelaide-1989). The [playable game's controllers](native.md#train-the-drivers) remain unchanged by this training run.
 
 ## How the experiment evolved
 
@@ -65,19 +67,16 @@ At each checkpoint we tested the same frozen networks on the same three grids, g
 
 ## Footage and checkpoints
 
-The [offline player][player] includes one full drive per generation and links to both combined-pedal tests. Generation 125 qualified on the fixed test. The other 19 films show retained practice improvements against the previous network on the same grid. The [viewing guide][guide] lists each gain and when the driver passed the old mark.
+The offline player (`Watch.html`) includes one full drive per generation and links to both combined-pedal tests. Generation 125 qualified on the fixed test. The other 19 films show retained practice improvements against the previous network on the same grid. The viewing guide (`Highlights.md`) lists each gain and when the driver passed the old mark.
 
 All 22 films run continuously from the countdown through the featured driver's finish or retirement. Only the camera angle changes. The archived films use 2560 × 1440 at 30 fps, H.264 CRF 30 and stereo audio. Use the [1440p and higher recording preset](video-recording.md) for new exports.
 
-The following links use the local DOWNFORCE archive on drive `K:`. To continue training, keep `Gen130/grid_memory.npz` and `Gen130/selection.json` together. Rescore the baseline if the sensor, pedal or collision settings change.
+In `K:\Archive\_Archive\Inventory.csv`, search `Original` for `Downforce\output\Adelaide 1989\Neural grid\Direct neural - Generations 111-130 - No car collisions\`. Open the matching `Located at` path relative to `K:\Archive\`. Check `K:\Archive\_Archive\Exceptions.csv` for exceptions. Results are in `Generations.csv`, `Drivers.csv` and `Pedal test.csv`.
 
-- [Generation results][results] · [Individual driver results][drivers] · [Paired pedal tests][pedals]
-- [All films and reports][films] · [Frozen engine, training scripts and checkpoints][source]
+Find `Watch.html` in `Code\HTML`, `Highlights.md` in `Documents\MD` and the race tables in `Data\CSV`. Extract the films and reports together so the player's relative links work. To continue training, keep `Gen130/grid_memory.npz` and `Gen130/selection.json` together. Rescore the baseline if the sensor, pedal or collision settings change.
 
-[player]: <file:///K:/Archive/Downforce/output/Adelaide 1989/Neural grid/Direct neural - Generations 111-130 - No car collisions/Watch.html>
-[guide]: <file:///K:/Archive/Downforce/output/Adelaide 1989/Neural grid/Direct neural - Generations 111-130 - No car collisions/Highlights.md>
-[results]: <file:///K:/Archive/Downforce/output/Adelaide 1989/Neural grid/Direct neural - Generations 111-130 - No car collisions/Generations.csv>
-[drivers]: <file:///K:/Archive/Downforce/output/Adelaide 1989/Neural grid/Direct neural - Generations 111-130 - No car collisions/Drivers.csv>
-[pedals]: <file:///K:/Archive/Downforce/output/Adelaide 1989/Neural grid/Direct neural - Generations 111-130 - No car collisions/Pedal test.csv>
-[films]: <file:///K:/Archive/Downforce/output/Adelaide 1989/Neural grid/Direct neural - Generations 111-130 - No car collisions/Adelaide 1989 - Cinematic highlights 111-130.zip>
-[source]: <file:///K:/Archive/Downforce/output/Adelaide 1989/Neural grid/Direct neural - Generations 111-130 - No car collisions/Working files - Neural races 111-130.zip>
+- [All films and reports][films]
+- [Frozen engine, training scripts and checkpoints][source]
+
+[films]: <file:///K:/Archive/Archives/ZIP/Downforce/output/Adelaide 1989/Neural grid/Direct neural - Generations 111-130 - No car collisions/Adelaide 1989 - Cinematic highlights 111-130.zip>
+[source]: <file:///K:/Archive/Archives/ZIP/Downforce/output/Adelaide 1989/Neural grid/Direct neural - Generations 111-130 - No car collisions/Working files - Neural races 111-130.zip>

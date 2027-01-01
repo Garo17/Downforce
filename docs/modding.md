@@ -1,17 +1,19 @@
 # Mod the GP1 campaign
 
-Put a UTF-8 JSON file named `gp1.json` in the DOWNFORCE data folder. Set `DOWNFORCE_HOME` to use a different folder. The default on Windows is `%LOCALAPPDATA%\Downforce`. On other platforms it is `downforce` inside `XDG_DATA_HOME`, which defaults to `~/.local/share`.
+> In the C++ game, press **I** in the garage to manage circuits and data packs, or **P** during founding to choose a pack. Follow [the native circuit guide](native.md#circuits-and-data-packs). This page documents the data format and example roster.
 
-The [Harbour preset](../examples/harbour-gp1.json) uses bundled circuits and supplies an original roster, rivals, sponsors, colours, research projects and scoring. Try it in a separate data folder. From PowerShell in the Windows release folder, run the following commands.
+Put a UTF-8 JSON file named `gp1.json` in the DOWNFORCE data folder. Set `DOWNFORCE_HOME` to use a different folder. The default on Windows is `%LOCALAPPDATA%\Downforce`.
+
+The [Harbour preset](../examples/harbour-gp1.json) uses bundled circuits and supplies an original roster, rivals, sponsors, colours, research projects and scoring. For a separate test career, run these commands in a fresh PowerShell window from the source repository.
 
 ```powershell
-$env:DOWNFORCE_HOME = Join-Path $PWD 'tmp\Harbour'
-New-Item -ItemType Directory -Force -Path $env:DOWNFORCE_HOME | Out-Null
-Copy-Item .\examples\harbour-gp1.json (Join-Path $env:DOWNFORCE_HOME 'gp1.json')
-.\DOWNFORCE.exe --campaign
+$env:DOWNFORCE_HOME = Join-Path $env:TEMP ('Harbour-' + [guid]::NewGuid().ToString())
+New-Item -ItemType Directory -Path $env:DOWNFORCE_HOME | Out-Null
+Copy-Item -LiteralPath .\examples\harbour-gp1.json -Destination (Join-Path $env:DOWNFORCE_HOME 'gp1.json')
+.\build\native\DOWNFORCE-GL.exe --campaign
 ```
 
-On Linux, run `mkdir -p ./Harbour && cp examples/harbour-gp1.json ./Harbour/gp1.json`, then `DOWNFORCE_HOME="$PWD/Harbour" ./DOWNFORCE --campaign`. When running from source, use `python run.py --campaign` in place of the executable.
+[Build the game](native.md#build-and-test) first if the local executable is missing. Keep the profile path to reopen that career.
 
 The campaign opens on the charter. Press **Esc** to choose your team name on the founding page. **F4** returns to the charter. Press **Enter** to sign. The historical heats use bundled venues and lead into your first GP1 season in 1967.
 
@@ -19,7 +21,7 @@ The career save contains the campaign settings that were in effect when you sign
 
 ## Edit the preset
 
-Use [the bundled settings](../downforce/data/campaign.json) as a reference. The copy alongside the executable is for reading. Save your changes in the data folder as `gp1.json`. An omitted field inherits its bundled value. The `engines`, `components` and `rules` objects also inherit individual omitted keys. Other lists and objects replace the whole corresponding field. Use unique keys and keep the file under 512,000 bytes. If the charter reports an invalid `gp1.json`, check the JSON syntax, field names and ranges in this guide.
+Use [the bundled settings](../downforce/data/campaign.json) as a reference. Save your changes in the data folder as `gp1.json`. An omitted field inherits its bundled value. The `engines`, `components` and `rules` objects also inherit individual omitted keys. Other lists and objects replace the whole corresponding field. Use unique keys and keep the file under 512,000 bytes. If the charter reports an invalid `gp1.json`, check the JSON syntax, field names and ranges in this guide.
 
 | Field | What to enter |
 | --- | --- |
@@ -38,7 +40,7 @@ Save `Nora Fenwick.png` in the `portraits` subfolder of the data folder to use i
 
 ### Add a circuit
 
-Create the `circuits` subfolder inside the data folder. Use the [JSON Track Designer](../tools/track_designer.md) or [paint a circuit](../README.md#paint-a-circuit) and save the finished layout there. For `Sable Quay.json`, add `"Sable Quay": 1` to `venues` and replace one stem in `calendar` with `"Sable Quay"`. The `1` selects the second country. Use 1–36 ASCII letters, digits, spaces, underscores or hyphens for a stem, starting with a letter or digit.
+Create the `circuits` subfolder inside the data folder. Use the [circuit editor](native.md#circuits-and-data-packs) and save the finished layout there. For `Sable Quay.json`, add `"Sable Quay": 1` to `venues` and replace one stem in `calendar` with `"Sable Quay"`. The `1` selects the second country. Use 1–36 ASCII letters, digits, spaces, underscores or hyphens for a stem, starting with a letter or digit.
 
 Each stem resolves to a `.png` or `.json` in the local `circuits` folder first, then in the bundled circuits. A PNG wins if both formats share a stem in the same folder. Local files with a bundled stem replace that course in the campaign, including historical heats at that venue.
 

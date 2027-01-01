@@ -1,10 +1,10 @@
 # 1989 Adelaide performance
 
-These figures describe the 13 constructor pairs in the [26-car DF-89 exhibition](../README.md#the-26-car-grid). To watch them, run `python run.py --adelaide-grid`. The [1995 circuit guide](../circuits/Adelaide_1995.md) covers the layout. A 1989 season started from the garage's [Turbo Era](../README.md#race-the-turbo-era) uses the six-car GP1 field and its own engine rules.
+These figures describe the 13 constructor pairs in the [26-car DF-89 exhibition](../README.md#adelaide-1989). To watch them, run `DOWNFORCE-GL.exe --adelaide-grid`. The [1995 circuit guide](../circuits/Adelaide_1995.md) covers the layout. A 1989 season started from the garage's historical formula menu uses the six-car GP1 field and its own engine rules.
 
 ## Race trim
 
-The [performance model](../downforce/performance_1989.py) moves each constructor halfway toward the 13-team average for power, car mass and wheelbase. It adds 75 kg for the driver and fuel. The 82 PS power gap becomes 41 PS. Both teammates get the same equipment in every grid slot.
+The original performance model moves each constructor halfway toward the 13-team average for power, car mass and wheelbase. It adds 75 kg for the driver and fuel. The 82 PS power gap becomes 41 PS. Both teammates get the same equipment in every grid slot.
 
 These are simulated results on the dry 1995 Adelaide layout. The same regular AI driver ran a standing lap and one timed flying lap in each chassis, first at full spread and then at the default 50%. All 26 runs were clean. The gap between the fastest and slowest flying laps fell from **1.820 s to 0.919 s**. Traffic and driver style can change the order in a race.
 
@@ -24,7 +24,7 @@ These are simulated results on the dry 1995 Adelaide layout. The same regular AI
 | Larrousse Lola LC89 | 616 | 575.4 | 279.4 | 89.168 | 88.934 |
 | McLaren MP4/5 | 655 | 575.4 | 285.6 | 87.628 | 88.190 |
 
-The peak speeds above come from the 50% runs. To compare the two trims, construct [`Car1989(*track.spawn, number=number, spread=1.0)`](../downforce/adelaide_1989.py) and repeat with `spread=0.5`, using a fresh `Driver1989` for each run. The [grid benchmark](../README.md#train-and-benchmark-the-adelaide-drivers) measures racing in traffic. Its classification includes overtaking and driver differences, so use the solo laps above to compare chassis.
+The peak speeds above come from the original 50% runs. See the [native race benchmark](native.md#repeat-a-career-or-measure-a-race) for the full field in traffic. Use the solo laps above to compare chassis.
 
 ### What changes on track
 

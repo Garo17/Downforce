@@ -2,7 +2,7 @@
 
 **Approved visual reference** for the optional crew. Use this portrait for future character art and models. It supersedes the earlier sketches.
 
-![Four catgirl mechanics in white, navy and gold Wren kit in the pit garage](catgirl-pit-crew.png)
+The local reference `docs/catgirl-pit-crew.png` shows four mechanics in white, navy and gold Wren kit in the pit garage.
 
 Keep the adult proportions, expressive anime faces, soft ears and matching tails. The crew wear Wren's 1989 uniform with navy shoulder panels, gold sleeve trim, work gloves and utility belts.
 
@@ -23,13 +23,4 @@ The shoulder panels, trousers, gloves and shoes match the car’s paint. The whi
 
 The catgirls share the School Motor Club's petite frame, with workwear fitted to the narrower shoulders and shorter limbs. Hair and ears follow the head, and each tail curls from the back of the belt. The tools and tyres stay full size.
 
-### Model and replay exports
-
-Run these commands with the project's Python environment active. The files go to `output/Adelaide 1995/1989/Catgirls`.
-
-| Command | Output |
-| --- | --- |
-| `python tools/preview_catgirl_crew.py` | Posed four-person GLB and studio PNG |
-| `python tools/crew_turntable.py --catgirls` | 20-second turntable with a portrait of each mechanic |
-| `python tools/animate_pit_crew.py --catgirls` | Animated 15-second pit stop GLB |
-| `python tools/film_pit_crew.py --catgirls --detail` | Half-speed close-ups from the game renderer |
+See the [native character tools](native.md#character-and-helmet-artwork) for model export and editing.

@@ -20,7 +20,7 @@ In 3D the black numbers on white plates count down the metres to turn-in. At the
 
 Select Adelaide 1995 in the circuit guide and return to the garage. Press **Space** to drive, **3** or **4** to manage six cars in dry weather or rain, or **Enter** to set up a race weekend.
 
-In the full project, **8** opens the [26-car DF-89 exhibition](../README.md#the-26-car-grid). The [1989 cars](../docs/1989-performance.md) race on this same 1995 layout. The [spectator runs](../README.md#adelaide-race-modes) use the original clockwise route and timing line. A renamed copy of the layout opens as an ordinary Track Designer circuit without the built-in street profiles and scenery.
+In the full project, **8** opens the [26-car DF-89 exhibition](../README.md#adelaide-1989). The [1989 cars](../docs/1989-performance.md) race on this same 1995 layout. The [spectator runs](../docs/native.md#drive-or-watch) use the original clockwise route and timing line. A renamed copy of the layout opens as an ordinary Track Designer circuit without the built-in street profiles and scenery.
 
 ## Taking the pit lane
 
@@ -36,11 +36,11 @@ The [1995 pit-entry incident](https://www.adelaidemotorsportfestival.com.au/post
 
 The street directions and intersections were estimated with the [1985–95 geographic reference](https://git.novox.be/jschoubben/f1-circuits/raw/branch/master/circuits/australia/adelaide/adelaide-street-circuit/1985-1995.geo.json) and checked against [Will Pittenger's 2010 long-course map](https://commons.wikimedia.org/wiki/File:Adelaide_(long_route).svg). Turns 7 and 8 sit toward the northern end of East Terrace, in the position used before the [2016 street realignment](https://www.abc.net.au/news/2016-08-28/re-aligned-east-terrace-road-opens-in-adelaide/7792388).
 
-Coordinates are metres east and north of a point near the timing line. The first 16 points are tangent intersections for turns 1–16. The final point splits the straight to position the grid without adding a turn. The standalone designer uses a nominal 12 m width and 2.5 m shoulders. In the built-in circuit, the [road profiles](../downforce/adelaide.py) vary the sealed width from 11.4 m through the chicane to 14.4 m approaching Britannia. East Terrace narrows between junctions. The two wall offsets vary independently, with the deepest escape area outside the final hairpin. The road edges, grip, timing gates, kerb strikes and rendered walls share these profiles.
+Coordinates are metres east and north of a point near the timing line. The first 16 points are tangent intersections for turns 1–16. The final point splits the straight to position the grid without adding a turn. The standalone designer uses a nominal 12 m width and 2.5 m shoulders. In the built-in circuit, the road profiles vary the sealed width from 11.4 m through the chicane to 14.4 m approaching Britannia. East Terrace narrows between junctions. The two wall offsets vary independently, with the deepest escape area outside the final hairpin. The road edges, grip, timing gates, kerb strikes and rendered walls share these profiles.
 
 The public streets have a rounded drainage crown, flatter at the intersections. The added fall varies from 3 to 17 mm per metre, superimposed on the survey's existing side slope. The same profile influences how water clears in the rain. Gutters, drain grates, faded street lines and patched joints mark the transitions. The widths, crown, corner radii, wall offsets, kerbs and joints are reconstruction estimates. No complete 1995 engineering survey was available.
 
-In 3D, look for sealed cracks and iron covers on East Terrace, lock-up marks approaching Britannia and loose rubber outside the bends. The [road texture](../downforce/adelaide_paving.py) also carries the grid boxes and launch marks. These details are illustrative and leave grip, bumps and drainage unchanged. Cars add fresh tyre marks during the session.
+In 3D, look for sealed cracks and iron covers on East Terrace, lock-up marks approaching Britannia and loose rubber outside the bends. The road texture also carries the grid boxes and launch marks. These details are illustrative and leave grip, bumps and drainage unchanged. Cars add fresh tyre marks during the session.
 
 The lap drops from about 48.3 m at the grid to 38.0 m along Rundle Road and climbs back to 51.4 m near Britannia. The [height grid](Adelaide_1995.csv) estimates the historic road from modern LiDAR. Sampling along the street keeps the nearby creek from pulling Rundle Road downhill. Resurfacing, changes in street alignment, drainage and the precise crossfall in 1995 remain uncertain.
 
@@ -48,13 +48,13 @@ The lap drops from about 48.3 m at the grid to 38.0 m along Rundle Road and clim
 
 On Rundle Road the view opens east across the parklands. Mount Lofty comes into view on the right. Through Brewery Bend it moves left across the windscreen. Halfway down Brabham Straight the summit sits about 7° left of the car's heading and 3.7° above level. Look for the three television masts on the ridge just to its right. The pit straight faces northwest, with the hills behind the driver.
 
-The [regional terrain](Adelaide_1995.hills.npz) uses the same world coordinates and vertical scale as the road. The camera projects the actual geometry in the cockpit, mirrors, chase and trackside views. Trees, stands, buildings and bridges can hide parts of the ridge. The masts use approximate heights and [ACMA transmission sites](https://www.acma.gov.au/sites/default/files/2025-10/8%20Television%20in%20Channel%20Order.pdf). Their 1995 profiles, vegetation, colours and atmospheric haze are illustrative.
+The local terrain file `Adelaide_1995.hills.npz` uses the same world coordinates and vertical scale as the road. The camera projects the actual geometry in the cockpit, mirrors, chase and trackside views. Trees, stands, buildings and bridges can hide parts of the ridge. The masts use approximate heights and [ACMA transmission sites](https://www.acma.gov.au/sites/default/files/2025-10/8%20Television%20in%20Channel%20Order.pdf). Their 1995 profiles, vegetation, colours and atmospheric haze are illustrative.
 
 ## Looking towards the city
 
 On the run west along Wakefield Road, look straight ahead for the vertical ribs of Wakefield House. The turn off Flinders Street, about 950 m into the lap, gives a wider view of the central business district. The rose granite tower at 91 King William Street rises behind 30 Pirie Street and the dark Grenfell Centre, known locally as the Black Stump. From the grid the tallest building is about 2 km away at a bearing of 285.5° from true north.
 
-The [city models](../downforce/adelaide_city.py) use the following [tower inventory](https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Adelaide#Tallest_buildings) for November 1995. Architectural heights exclude aerials. The buildings are identified by period name or street address. Later towers such as Frome Central and Realm are absent.
+The city models use the following [tower inventory](https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Adelaide#Tallest_buildings) for November 1995. Architectural heights exclude aerials. The buildings are identified by period name or street address. Later towers such as Frome Central and Realm are absent.
 
 | Landmark | Year | Height above street |
 | --- | ---: | ---: |
@@ -76,23 +76,23 @@ The city and hills use the actual perspective of each camera. The hills draw fir
 
 ## From above
 
-Follow the creek through [Rymill Park](../downforce/adelaide_surrounds.py) to the lake. The water turns turquoise in the shallows around the island. Two footbridges lead to a circular flower garden. On the eastern shore, the [boat-hire kiosk](../downforce/adelaide_lakeside.py) faces a timber jetty with four rowing boats. Bartels Road crosses the infield between the lake and the cricket oval.
+Follow the creek through Rymill Park to the lake. The water turns turquoise in the shallows around the island. Two footbridges lead to a circular flower garden. On the eastern shore, the boat-hire kiosk faces a timber jetty with four rowing boats. Bartels Road crosses the infield between the lake and the cricket oval.
 
-Look behind the Jones and Brabham stands for striped refreshment booths along the gravel paths. Beyond the Kent Town silos, the sawtooth roofs and loading yards of the [workshops](../downforce/adelaide_suburbs.py) give way to verandahs and small gardens towards Rose Park. On the city side of the circuit, look for the long roof windows of the East End warehouses below the office towers.
+Look behind the Jones and Brabham stands for striped refreshment booths along the gravel paths. Beyond the Kent Town silos, the sawtooth roofs and loading yards of the workshops give way to verandahs and small gardens towards Rose Park. On the city side of the circuit, look for the long roof windows of the East End warehouses below the office towers.
 
-At Victoria Park, the [service lane](../downforce/adelaide_paddock.py) behind the garages leads past team marquees and television trucks. Across the track, the paths behind the grandstands lead to the [spectator stalls, wheel and car park](../downforce/adelaide_villages.py). The smaller streets, planting, park facilities and race-day layout are illustrative. The painted overhead view and 3D scene use the same ground plan.
+At Victoria Park, the service lane behind the garages leads past team marquees and television trucks. Across the track, the paths behind the grandstands lead to the spectator stalls, wheel and car park. The smaller streets, planting, park facilities and race-day layout are illustrative. The painted overhead view and 3D scene use the same ground plan.
 
-In the 3D views, the grandstands are quieter in the morning and busiest around the afternoon race. Watch the [aisle seats](../downforce/spectator_attendance.py) beside the stairs. Fans arrive from behind the stands, climb to their rows and sit down. Some take a break and come back to the same seat. More leave for the day as the afternoon wears on.
+In the 3D views, the grandstands are quieter in the morning and busiest around the afternoon race. Watch the aisle seats beside the stairs. Fans arrive from behind the stands, climb to their rows and sit down. Some take a break and come back to the same seat. More leave for the day as the afternoon wears on.
 
-Watch the paths in front of the grandstands and the striped booths behind Jones and Brabham. [Spectators](../downforce/pedestrians.py) stop beside sellers in red aprons, pay with a banknote and take a cup from the seller’s hand. Follow a customer to see them pause for a sip and drop the cup into a green bin. Sellers restock their trays at the red coolers.
+Watch the paths in front of the grandstands and the striped booths behind Jones and Brabham. Spectators stop beside sellers in red aprons, pay with a banknote and take a cup from the seller’s hand. Follow a customer to see them pause for a sip and drop the cup into a green bin. Sellers restock their trays at the red coolers.
 
 ## Trackside details
 
-The [seating plan](../downforce/adelaide_grandstands.py) divides the spectator areas on the [1995 programme map](https://i.ebayimg.com/images/g/zOYAAOSwPmRk0GrA/s-l1200.jpg) into 61 trackside sections. The classic map, 3D scene and crowd audio share their positions. Section boundaries, seat counts, hospitality tents and dimensions are reconstruction estimates.
+The seating plan divides the spectator areas on the [1995 programme map](https://i.ebayimg.com/images/g/zOYAAOSwPmRk0GrA/s-l1200.jpg) into 61 trackside sections. The classic map, 3D scene and crowd audio share their positions. Section boundaries, seat counts, hospitality tents and dimensions are reconstruction estimates.
 
-The 23 [corporate stands](../downforce/adelaide_hospitality.py) have paired canvas peaks over each seating block. At Victoria Park, two levels of seating overlook the pit lane from above the garages. Across the service lane, the team marquees have open counters and standing tables. The trim colours, VIP plaques and interior furnishings are period-inspired details.
+The 23 corporate stands have paired canvas peaks over each seating block. At Victoria Park, two levels of seating overlook the pit lane from above the garages. Across the service lane, the team marquees have open counters and standing tables. The trim colours, VIP plaques and interior furnishings are period-inspired details.
 
-The programme marks the pit pavilions as corporate facilities. The [corporate boxes](../downforce/adelaide_boxes.py) occupy the upper floor of the six garage buildings beside the podium. Each green gable shelters a lounge opening onto the viewing deck. The three rooms per building, letter codes, timber fittings and CRT timing screens are reconstruction choices. The [nursery supplier’s account](https://www.westtorrens.sa.gov.au/files/sharedassets/public/v/2/objective-digitalpublications/external-website/publications/2023-preserving-memories-lee-prettejohn-oral-history.pdf#page=20) describes supplying greenery and flowers for the boxes.
+The programme marks the pit pavilions as corporate facilities. The corporate boxes occupy the upper floor of the six garage buildings beside the podium. Each green gable shelters a lounge opening onto the viewing deck. The three rooms per building, letter codes, timber fittings and CRT timing screens are reconstruction choices. The [nursery supplier’s account](https://www.westtorrens.sa.gov.au/files/sharedassets/public/v/2/objective-digitalpublications/external-website/publications/2023-preserving-memories-lee-prettejohn-oral-history.pdf#page=20) describes supplying greenery and flowers for the boxes.
 
 Look left from the grid for the shallow roof and gold and green seating in this [1995 photograph of the pit straight](https://commons.wikimedia.org/wiki/File:1995_Australian_Grand_Prix_1.jpg). The hospitality stands have peaked canvas awnings and pink petunias, as recalled in the [nursery supplier’s oral history](https://www.westtorrens.sa.gov.au/files/sharedassets/public/v/2/objective-digitalpublications/external-website/publications/2023-preserving-memories-lee-prettejohn-oral-history.pdf#page=20). Beyond the Stag Hotel, the Jones Straight seats lead to the Malthouse stands at Brewery Bend. Brabham Straight starts with low open bleachers and ends with taller banks on the approach to the roundabout.
 
@@ -100,7 +100,7 @@ The footbridges follow the programme map. The yellow merge markings follow the [
 
 The 3D start gantry uses the [red-to-green sequence preceding the 1996 change](https://au.motorsport.com/f1/news/formula-one-faq-modified-96-10-15-part-2-2/1676087/). A marshal waves the chequered flag on the final approach in a race, a nod to [Adelaide's famous finishes](https://artsandculture.google.com/asset/adelaide-grand-prix-chequered-flag/swFq9flVsJVKuQ). Yellow flags signal local GP hazards. TV platforms, photographers, spectators and paddock transporters are staged for the period.
 
-Look for the yellow recovery cranes at the Senna chicane, East Terrace, Brewery Bend, Britannia and the final hairpin. The [recovery crews](../downforce/recovery_cranes.py) can lift stranded cars clear of the circuit. Three blue TV jibs cover the end of Wakefield Road, the Stag Hotel corner and the return to Victoria Park. Their [cameras](../downforce/adelaide_tv.py) follow the cars. On Flinders Street, look left above the rooftops for the East End tower crane. The positions are illustrative.
+Look for the yellow recovery cranes at the Senna chicane, East Terrace, Brewery Bend, Britannia and the final hairpin. The recovery crews can lift stranded cars clear of the circuit. Three blue TV jibs cover the end of Wakefield Road, the Stag Hotel corner and the return to Victoria Park. Their cameras follow the cars. On Flinders Street, look left above the rooftops for the East End tower crane. The positions are illustrative.
 
 The scenery uses simplified period models, including the [Stag Hotel](https://d31atr86jnqrq2.cloudfront.net/heritage-places/heritage-place-information-sheet-295-299-rundle-street.pdf), [Fruit and Produce Exchange](https://d31atr86jnqrq2.cloudfront.net/heritage-places/heritage-place-information-sheet-adelaide-fruit-and-produce-exchange.pdf) and [Kent Town Brewery](https://data.environment.sa.gov.au/Content/Publications/10268_Research.pdf). Building dimensions, spectators and advertising are illustrative.
 
@@ -108,13 +108,13 @@ The East End also includes [Dimora](https://d31atr86jnqrq2.cloudfront.net/herita
 
 Victoria Park was still a horse racing venue. Beyond the white rails, look for the central gable and ironwork of the [1880s grandstand](https://d31atr86jnqrq2.cloudfront.net/heritage-places/heritage-place-information-sheet-victoria-park-grandstand.pdf), the Members' stand and the [Derby stand](https://morphettville.com.au/about/history-2/) facing west across the bend. The [heritage survey](https://data.environment.sa.gov.au/Content/Publications/26393_Summary.pdf) and [parkland guide](https://www.adelaide-parklands.asn.au/park-16-north-tour) informed the gatehouse, nearby facilities and planting. The former betting ring, demolished stands, rail layout, mature gums and November grass colours are approximate. Surviving building positions use the OpenStreetMap attribution above.
 
-Run `python -m downforce.track_design circuits/Adelaide_1995.json` from the project root to validate the circuit.
+Open `Adelaide_1995.json` in the [native circuit editor](../docs/native.md#circuits-and-data-packs) to inspect the route.
 
 ## Rebuilding the 12 November 1995 setting
 
 The default 3D circuit combines the 1995 reconstruction with DOWNFORCE's original parody advertisements. Look for PMS in the pits, SHITYEAR on Brabham Straight and the original roadside billboards around the lap. Set the environment variable `DOWNFORCE_ADELAIDE_ADS=historical` before launching to see the period signage described below.
 
-The [Adelaide F1 archive](../docs/adelaide-f1/README.md) covers all eleven Grands Prix. Photographs of the final weekend take priority. Earlier views help identify enduring structures, though advertising and temporary works changed between events.
+The archived Adelaide F1 research covers all eleven Grands Prix. Photographs of the final weekend take priority. Earlier views help identify enduring structures, though advertising and temporary works changed between events.
 
 | Place | What to check in DOWNFORCE | Evidence and limits |
 | --- | --- | --- |
@@ -126,7 +126,7 @@ The [Adelaide F1 archive](../docs/adelaide-f1/README.md) covers all eleven Grand
 
 At the Stag Hotel, the [earlier Grand Prix view of the balcony](https://www.snaplap.net/adelaide-street-circuit/) informed the deep cornice, iron brackets and red and white parasols. The earlier sponsor boards in that photograph were excluded.
 
-The [sign artwork and placement list](../downforce/adelaide_ads.py) use lettering and shapes drawn in code. The EDS and city designs recur where an individual bridge face or stretch of wall could not be identified. These placements, exact typefaces and colours, dimensions and tyre-bank boundaries remain estimates. The [Grand Prix Office slide register](https://archival.collections.slsa.sa.gov.au/brg/BRG269_12_GrandPrixOffice_speciallist.pdf#page=38) lists a 1995 signage series in box 166. The individual photographs would help verify those placements.
+The sign artwork and placement list use lettering and shapes drawn in code. The EDS and city designs recur where an individual bridge face or stretch of wall could not be identified. These placements, exact typefaces and colours, dimensions and tyre-bank boundaries remain estimates. The [Grand Prix Office slide register](https://archival.collections.slsa.sa.gov.au/brg/BRG269_12_GrandPrixOffice_speciallist.pdf#page=38) lists a 1995 signage series in box 166. The individual photographs would help verify those placements.
 
 DOWNFORCE retains its selectable cars, liveries, crews, race rules and field sizes on this circuit.
 
@@ -134,8 +134,8 @@ DOWNFORCE retains its selectable cars, liveries, crews, race rules and field siz
 
 Both elevation datasets are © Commonwealth of Australia (Geoscience Australia), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The game includes the following adaptations.
 
-* [5 metre LiDAR DEM](https://researchdata.edu.au/digital-elevation-model-grid-wcs/3426741). [The road builder](../tools/adelaide_surface.py) samples the centre and 3 m to either side. It filters the longitudinal profile over 14 m and crossfall over 22 m (Gaussian standard deviations), limiting crossfall to 2% either way. It blends this street surface into the surrounding ground over 13–28 m from the centreline. The 113 by 117 grid covers 1,123 by 1,160.5 metres.
-* [One arc second SRTM hydrologically enforced DEM](https://pid.geoscience.gov.au/dataset/ga/71498). [The hills builder](../tools/adelaide_hills.py) projects the grid onto the local tangent plane at the timing line (34.929705° S, 138.619890° E), accounting for Earth curvature. It samples at 36 m in the main range and more coarsely on the plain and in the distance. Elevations are stored in decimetres relative to that plane. The grid resolution smooths narrow summits.
+* [5 metre LiDAR DEM](https://researchdata.edu.au/digital-elevation-model-grid-wcs/3426741). The road builder samples the centre and 3 m to either side. It filters the longitudinal profile over 14 m and crossfall over 22 m (Gaussian standard deviations), limiting crossfall to 2% either way. It blends this street surface into the surrounding ground over 13–28 m from the centreline. The 113 by 117 grid covers 1,123 by 1,160.5 metres.
+* [One arc second SRTM hydrologically enforced DEM](https://pid.geoscience.gov.au/dataset/ga/71498). The hills builder projects the grid onto the local tangent plane at the timing line (34.929705° S, 138.619890° E), accounting for Earth curvature. It samples at 36 m in the main range and more coarsely on the plain and in the distance. Elevations are stored in decimetres relative to that plane. The grid resolution smooths narrow summits.
 
 Each builder includes the source coverage request. Both grids run west to east in rows from north to south. The game uses the bundled files offline.
 

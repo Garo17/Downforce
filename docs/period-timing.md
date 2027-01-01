@@ -11,12 +11,14 @@ that driver. Pause and time acceleration work in every era.
 | 1984–1990 | Computer timing follows live position, running gaps and sector splits. | Two-way team radio. |
 | 1991 onward | Live telemetry adds speed, gear, temperatures, oil pressure, tyre condition and fuel readings to the timing desk. | Two-way team radio. |
 
-The lap chart compares crossing times at the same completed lap. The stopwatch
+The lap chart retains every valid completed-lap time. It can compare crossing
+times at the same lap even when the leader is several laps ahead. The stopwatch
 resolution and equipment changeover years are game rules.
 
 The early boards show queued instructions and the existing pit plan. Sending a
 different instruction of the same type replaces the first one. Selecting the
-driver's current setting cancels that queued choice. Drivers can be briefed
+driver's current setting cancels that queued choice. A forward crossing still
+delivers a board if a missed checkpoint invalidates the lap. Drivers can be briefed
 before the start. Service plans use the circuit's existing pit entry point.
 
 Race checkpoints keep the completed-lap chart and queued orders. Older

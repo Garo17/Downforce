@@ -1,39 +1,36 @@
 # AGENTS.md
 
-## Automatic delegation for development
+## Development
 
-- Handle straightforward questions, small fixes, and routine changes directly.
-  Delegate when a substantial independent task saves lead work or a difficult
-  decision needs expert review. Give each investigation one owner.
-- Use `gpt-6.1-terra` at `medium` for bounded, read-only work such as mapping a
-  call path, finding relevant tests, comparing captures, or triaging logs.
-- Use `gpt-6.2-sol` at `high` for self-contained implementation, regression
-  tests, or focused debugging with a clear way to verify the result.
-- Use `gpt-6.3-astra` at `high` for difficult work that spans multiple systems.
-  Use `xhigh` for especially hard cases such as races, conflicting profiling
-  evidence, or a regression that survived a focused fix. If Astra is already
-  the lead, keep that reasoning with the lead.
-- Use those three models for automatic delegation. Reserve Max and higher
-  efforts for manual selection. If the intended model or effort is unavailable,
-  keep the work with the lead.
-- Start with one worker. Use a second only for independent work with disjoint
-  edit scopes. Only the lead may spawn workers.
-- Spawn each worker with fresh context (`fork_turns="none"` where supported)
-  and explicitly set its model and reasoning effort. Include the project
-  context it needs, exact task, relevant constraints, allowed edit scope,
-  and acceptance checks. Ask for concise findings with file references and
-  the results of any checks it ran.
-- The lead reviews the evidence and any diff, integrates the work, and verifies
-  the result through the project's normal entry points. Inspect visual changes
-  in the running app when possible. The lead writes the final response.
-- Sol High is the project default. Respect the model and effort selected for
-  the lead in the current session. The two-worker limit excludes the lead.
+- Include all changes in the main Windows build unless the maintainer
+  explicitly specifies otherwise.
+- Work solo by default. Keep plans brief, read only relevant files and limit
+  log output to useful excerpts.
+- Delegate only when a substantial independent task clearly saves work. Use
+  one fresh-context worker with a narrow scope and a short report. Choose
+  Sol High or Terra High. Use additional workers only on explicit request.
+
+## Testing
+
+- For docs-only edits, review the diff. For routine code changes, run the
+  smallest relevant test or smoke check and stop once it passes.
+- Reuse valid results, including worker checks and visual comparisons.
+  Expand coverage for failures, cross-system risks, releases or user requests.
 
 ## GitHub commits
 
 Before committing, review the staged files with `git diff --cached --name-status`
 and check their sizes. Exclude all media and large files. Before pushing to
 GitHub, verify that the outgoing commits contain only code and documentation.
+
+Before each commit, check staged filenames and file contents, the commit message,
+and the effective Git author and committer identities for the maintainer's real
+name, personal email addresses, and identifying email handles. Use the private
+search terms provided by the maintainer and keep them out of repository files and
+commit messages. Use a project alias and a privacy-safe email address for commit
+attribution. Before each push, check every outgoing commit's author and committer
+metadata, message, filenames, and file contents for the same identifiers.
+Resolve any matches before committing or pushing.
 
 ## Graphical updates
 
@@ -48,8 +45,34 @@ scripts before running an encode. See the [video recording guide](docs/video-rec
 
 ## Backup and render storage
 
-Write project backups directly to `K:\Archive\Downforce\output\Backups`.
-Use a job folder under `K:\Archive\Downforce\tmp` for large temporary
-renders, frame sequences, working clips and intermediate audio. Set the
-working and output paths before starting. If K: is unavailable, pause the
-large write and report it.
+Use `K:\Archive\` for central archiving and bulk storage. Follow
+`K:\Archive\ARCHIVE_SPEC.md` for classification, compression, conversion
+and storage. Use `K:\Archive\<Category>\<UPPERCASE EXTENSION>\<original project-relative or source-relative path>`.
+Preserve names and meaningful subfolders. Never recreate project or output
+directories at the archive root. Prevent overwrites and verify archived
+copies before removing originals. Existing live folders are exceptions for
+ongoing work only. Never send new archive work to those folders.
+
+Find migrated files in `K:\Archive\_Archive\Inventory.csv` by matching
+`Original` and resolving `Located at` relative to `K:\Archive\`.
+Check `K:\Archive\_Archive\Exceptions.csv` for exceptions.
+
+Retain the designated manual backup hierarchy under its file type, for
+example `K:\Archive\Archives\ZIP\Downforce\output\Backups\`. Keep manual
+and automatic backups separate. Preserve automatic configurations unless
+explicitly asked to migrate them.
+
+Before rendering, configure working, temporary and output paths. Write
+all generated media directly to their type folders on K:, including
+video previews, intermediates and final exports.
+Use the same job suffix for temporary renders, frames and intermediate
+audio under their respective types. Archive PPM as WebP at quality **95**.
+Avoid staging large files on other drives. If K: is unavailable, pause
+affected writes, report the blocker and continue independent work. Never
+silently fall back to a different drive. See the [archive examples](docs/project-history.md#archive-layout).
+
+## Centralised Launcher
+
+Publish and verify the main Windows release and any edition shortcuts from
+`E:\github\Downforce`. Keep the last verified target available during builds
+and cleanup. Follow the [launcher publishing and media guide](docs/project-history.md#centralised-launcher).

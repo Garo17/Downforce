@@ -2,9 +2,27 @@
 
 Use the `fast` encoder speed preset for every video encode or re-encode,
 including previews, intermediate clips and final exports at any resolution.
-With FFmpeg and `libx264`, pass `-preset fast` as an output option. When using
-`imageio_ffmpeg.write_frames` with `libx264`, include
-`output_params=["-preset", "fast"]` alongside any other output parameters.
+With FFmpeg and `libx264`, pass `-preset fast` as an output option.
+
+## Capture and archive paths
+
+Use `K:\Archive\` for bulk storage. Before rendering, configure working, temporary and output paths using [the project layout](project-history.md#archive-layout) and `K:\Archive\ARCHIVE_SPEC.md`. Write all generated media directly to their type folders on K:, including recordings, previews, intermediates and finals. Reserve live folders for ongoing jobs only. Use the same job path across categories for temporary renders, frames and audio.
+
+| Output | Example job folder |
+| --- | --- |
+| Matroska preview or final | `K:\Archive\Video\MKV\Downforce\tmp\<job>\` |
+| MP4 clip | `K:\Archive\Video\MP4\Downforce\tmp\<job>\` |
+| PNG sequence | `K:\Archive\Images\PNG\Downforce\tmp\<job>\` |
+| Intermediate WAV | `K:\Archive\Audio\WAV\Downforce\tmp\<job>\` |
+
+For archive intake, convert PPM frames to WebP at quality **95** under `Images\WEBP` with the same job path. Preserve basenames. Prevent overwrites and verify archived files before removing sources. Avoid staging large files on another drive. If K: is unavailable, pause affected writes and report the blocker. Continue independent work without redirecting output.
+
+## Neural race footage
+
+Include cockpit views alongside exterior shots in every cinematic neural
+race and highlight. Keep the instruments and mirrors in view. Show the
+driver, model ID, generation and live neural telemetry throughout the film,
+including after camera changes.
 
 ## Recording format at 1440p and above
 
@@ -32,24 +50,15 @@ at 60 fps uses level 5.2. [H.264 Annex A level limits](https://hlevkin.com/hlevk
 At 1440 pixels tall, fit other aspect ratios onto the 2560 × 1440 frame with
 black bars as needed. Silent footage carries a silent stereo FLAC track.
 
-Some existing scripts set their own speed preset or use the encoder default.
-Check their encoder settings and set the speed preset to `fast` before running
-an encode.
+## Native replay
 
-The marshal preview (`python tools/preview_marshals.py --movie`) uses this
-recording format. The SIGMA renderer selects it when the requested frame height
-reaches 1440 pixels.
-Pass a prepared audio mix with `--audio` if the SIGMA film has sound.
+From the source repository, use the recording script to preview a job without writing any files. Specify one restored generation with `-GenerationDirectory` or use its original inventory path as shown here.
 
 ```powershell
-python tools/film_sigma.py --movie --width 2560 --out "output/SIGMA.mkv"
+$gen = 'Downforce\output\Adelaide 1989\Neural grid\Native five-lap training\Series\Gen382'
+.\scripts\Record-DownforceReplay.ps1 -ArchivedGeneration $gen -Job 'Adelaide G382 review' -Mode Preview -Plan
 ```
 
-Convert an existing 1440p or higher video to the same format. The converter
-uses `imageio-ffmpeg`, keeps the source file, and refuses to overwrite a file.
-An existing 30 fps source repeats frames to reach 60 fps. Render new footage
-at 60 fps to capture the extra motion samples.
+Omit `-Plan` to run the job. Choose a fresh job name each time. Modes are `Verify`, `Proof`, `Preview` and `Film`. For the last two, provide `-FFmpeg` and `-FFprobe` if they are outside PATH. The script selects the published recorder if it supports `--archive-job`, otherwise it checks the isolated `build\archive-tools` recorder. Pass `-ReplayExecutable` to select a compatible build explicitly.
 
-```powershell
-python tools/recording.py "old.mp4" "new.mkv"
-```
+The recorder places JSON reports, PNG images, raw S32 audio, MKV video, text and logs in separate folders with the same `Downforce\tmp\<job>` suffix. It configures the working and temporary directory under `Data\TMP`. Video frames stream directly to FFmpeg. The native `--out` option remains available for isolated verification without media.

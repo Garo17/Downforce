@@ -2,9 +2,13 @@ Working notes and early ideas for DOWNFORCE. The championship became Grand Prix 
 
 !Project archive
 
-Save all DOWNFORCE footage under K:\Archive\Downforce. This includes raw recordings, gameplay and QA captures, rendered frame sequences, intermediate videos, and final exports. Set capture and render output paths to a subfolder of the archive before starting each job.
+Use K:\Archive\ for central archiving and bulk storage. Follow K:\Archive\ARCHIVE_SPEC.md for classification, compression, conversion and storage. Use <Category>\<UPPERCASE EXTENSION>\<original project-relative or source-relative path>. Preserve filenames and meaningful subfolders. Keep existing live folders for their current jobs only. Never direct new archive work there or recreate legacy folders at the archive root. Prevent overwrites and verify archived copies before removing originals.
 
-Save future release packages, QA screenshots, and completed renders in the same archive. Use output\vX.Y.Z for release packages, output\qa for QA screenshots grouped by run, and a project or run subfolder for completed renders. After a QA or broadcast run is complete, archive any working files needed to reproduce it.
+Find a migrated file by matching Original in K:\Archive\_Archive\Inventory.csv. Open Located at relative to K:\Archive\. Check K:\Archive\_Archive\Exceptions.csv for exceptions.
+
+Set working, temporary and output paths before recording. Write all generated media directly to their respective type folders on K:, including gameplay, QA footage, previews, intermediate clips and finals. Use the same job path below each type for temporary renders, frames and intermediate audio. For example, use Video\MKV, Images\PNG and Audio\WAV followed by Downforce\tmp\<job>\. Archive PPM images as WebP at quality 95. Avoid staging large files on other drives. If K: is unavailable, pause affected writes, report the blocker and continue independent work without switching drives.
+
+Keep Downforce\output\vX.Y.Z for release packages and Downforce\output\qa\<run> for QA screenshots beneath the appropriate type. Keep manual backups in their designated hierarchy under that type, separate from automatic backups. Preserve automatic configurations unless explicitly asked to migrate them. See docs/project-history.md for examples.
 
 !Original pitch
 
@@ -24,6 +28,8 @@ Having said that, I've recently had a kind of dream in the back of my head of ma
 
 !Other feature ideas
 
+* Watch historic races in the game.
+* Realistic camera mode limits views to shots a TV crew could capture during a live race broadcast.
 * If there is commentary there must be Murray-isms ("There's nothing wrong with the car except that it's on fire")
 
 !Racetrack design
